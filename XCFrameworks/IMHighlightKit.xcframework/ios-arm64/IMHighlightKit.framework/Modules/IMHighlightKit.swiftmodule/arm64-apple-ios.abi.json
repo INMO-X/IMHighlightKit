@@ -7432,322 +7432,322 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Models\/IMHighlightEnums.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Models\/IMHighlightEnums.swift",
       "kind": "IntegerLiteral",
       "offset": 1259,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Models\/IMHighlightEnums.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Models\/IMHighlightEnums.swift",
       "kind": "IntegerLiteral",
       "offset": 1304,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Models\/IMHighlightEnums.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Models\/IMHighlightEnums.swift",
       "kind": "IntegerLiteral",
       "offset": 1372,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Models\/IMHighlightEnums.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Models\/IMHighlightEnums.swift",
       "kind": "IntegerLiteral",
       "offset": 1436,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Models\/IMHighlightEnums.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Models\/IMHighlightEnums.swift",
       "kind": "StringLiteral",
       "offset": 1745,
       "length": 4,
       "value": "\"CN\""
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Models\/IMHighlightEnums.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Models\/IMHighlightEnums.swift",
       "kind": "StringLiteral",
       "offset": 1768,
       "length": 8,
       "value": "\"GLOBAL\""
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightImageEncoder.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightImageEncoder.swift",
       "kind": "IntegerLiteral",
       "offset": 482,
       "length": 9,
       "value": "1000000"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightImageEncoder.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightImageEncoder.swift",
       "kind": "IntegerLiteral",
       "offset": 973,
       "length": 4,
       "value": "2048"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/IMHighlightKit.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/IMHighlightKit.swift",
       "kind": "StringLiteral",
       "offset": 1860,
       "length": 31,
       "value": "\"IMHighlightKit.tasksDidChange\""
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/IMHighlightKit.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/IMHighlightKit.swift",
       "kind": "StringLiteral",
       "offset": 2192,
       "length": 45,
       "value": "\"IMHighlightKit.collageAvailabilityDidChange\""
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/IMHighlightKit.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/IMHighlightKit.swift",
       "kind": "StringLiteral",
       "offset": 2515,
       "length": 32,
       "value": "\"IMHighlightKit.collage.enabled\""
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/IMHighlightKit.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/IMHighlightKit.swift",
       "kind": "StringLiteral",
       "offset": 2671,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/IMHighlightKit.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/IMHighlightKit.swift",
       "kind": "Dictionary",
       "offset": 3002,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/IMHighlightKit.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/IMHighlightKit.swift",
       "kind": "BooleanLiteral",
       "offset": 10763,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Network\/IMHighlightResponses.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Network\/IMHighlightResponses.swift",
       "kind": "IntegerLiteral",
       "offset": 1138,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Network\/IMHighlightResponses.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Network\/IMHighlightResponses.swift",
       "kind": "StringLiteral",
       "offset": 1188,
       "length": 6,
       "value": "\"true\""
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Network\/IMHighlightResponses.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Network\/IMHighlightResponses.swift",
       "kind": "StringLiteral",
       "offset": 1203,
       "length": 3,
       "value": "\"1\""
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Network\/IMHighlightResponses.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Network\/IMHighlightResponses.swift",
       "kind": "IntegerLiteral",
       "offset": 1667,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Network\/IMHighlightResponses.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Network\/IMHighlightResponses.swift",
       "kind": "IntegerLiteral",
       "offset": 1691,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Network\/IMHighlightResponses.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Network\/IMHighlightResponses.swift",
       "kind": "StringLiteral",
       "offset": 1718,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Network\/IMHighlightResponses.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Network\/IMHighlightResponses.swift",
       "kind": "BooleanLiteral",
       "offset": 1850,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Network\/IMHighlightResponses.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Network\/IMHighlightResponses.swift",
       "kind": "IntegerLiteral",
       "offset": 2052,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Network\/IMHighlightResponses.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Network\/IMHighlightResponses.swift",
       "kind": "BooleanLiteral",
       "offset": 4068,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Network\/IMHighlightResponses.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Network\/IMHighlightResponses.swift",
       "kind": "Array",
       "offset": 4103,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Network\/IMHighlightResponses.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Network\/IMHighlightResponses.swift",
       "kind": "Array",
       "offset": 4593,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Network\/IMHighlightResponses.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Network\/IMHighlightResponses.swift",
       "kind": "IntegerLiteral",
       "offset": 4618,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Network\/IMHighlightResponses.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Network\/IMHighlightResponses.swift",
       "kind": "IntegerLiteral",
       "offset": 4642,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Network\/IMHighlightResponses.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Network\/IMHighlightResponses.swift",
       "kind": "IntegerLiteral",
       "offset": 4667,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightSyncManager.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightSyncManager.swift",
       "kind": "Array",
       "offset": 1894,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightSyncManager.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightSyncManager.swift",
       "kind": "Array",
       "offset": 2380,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightSyncManager.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightSyncManager.swift",
       "kind": "Array",
       "offset": 2681,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightSyncManager.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightSyncManager.swift",
       "kind": "Array",
       "offset": 2808,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightSyncManager.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightSyncManager.swift",
       "kind": "BooleanLiteral",
       "offset": 3346,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightSyncManager.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightSyncManager.swift",
       "kind": "Array",
       "offset": 3463,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightSyncManager.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightSyncManager.swift",
       "kind": "BooleanLiteral",
       "offset": 3561,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightSyncManager.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightSyncManager.swift",
       "kind": "Dictionary",
       "offset": 4183,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightSyncManager.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightSyncManager.swift",
       "kind": "Dictionary",
       "offset": 4885,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightSyncManager.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightSyncManager.swift",
       "kind": "Dictionary",
       "offset": 5256,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightSyncManager.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightSyncManager.swift",
       "kind": "BooleanLiteral",
       "offset": 7488,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightSyncManager.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightSyncManager.swift",
       "kind": "Array",
       "offset": 11652,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightSyncManager.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightSyncManager.swift",
       "kind": "IntegerLiteral",
       "offset": 14528,
       "length": 3,
       "value": "300"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightSyncManager.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightSyncManager.swift",
       "kind": "Array",
       "offset": 15089,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Models\/IMHighlightTask.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Models\/IMHighlightTask.swift",
       "kind": "IntegerLiteral",
       "offset": 2275,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightTaskService.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightTaskService.swift",
       "kind": "BooleanLiteral",
       "offset": 649,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Service\/IMHighlightTaskService.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Service\/IMHighlightTaskService.swift",
       "kind": "StringLiteral",
       "offset": 4689,
       "length": 27,
       "value": "\"com.inmo.highlight.encode\""
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imhighlightkit-build-XXXX.s6g3l5kN1m\/IMHighlightKit\/Sources\/IMHighlightKit\/Store\/IMHighlightTaskStore.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imhighlightkit-build-XXXX.0QN6JynqvA\/IMHighlightKit\/Sources\/IMHighlightKit\/Classes\/Store\/IMHighlightTaskStore.swift",
       "kind": "StringLiteral",
       "offset": 764,
       "length": 22,
