@@ -4,8 +4,8 @@ use_frameworks! :linkage => :static
 target 'IMHighlightKit_Example' do
   # pod 'IMBaseKit', :path => '../../IMBaseKit'
   # pod 'IMHighlightKit', :path => '../'
-  pod 'IMBaseKit', :git => 'https://github.com/INMO-X/IMBaseKit.git', :tag => '0.1.2'
-  pod 'IMHighlightKit', :git => 'https://github.com/INMO-X/IMHighlightKit.git', :tag => '0.1.2'
+  pod 'IMBaseKit', :git => 'https://github.com/INMO-X/IMBaseKit.git', :tag => '0.1.5'
+  pod 'IMHighlightKit', :git => 'https://github.com/INMO-X/IMHighlightKit.git', :tag => '0.1.5'
 end
 
 post_install do |installer|

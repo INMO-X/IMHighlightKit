@@ -9,8 +9,8 @@ platform :ios, '15.0'
 use_frameworks! :linkage => :static   # dynamic 也可以
 
 target 'YourApp' do
-  pod 'IMBaseKit',      :git => 'https://github.com/INMO-X/IMBaseKit.git',      :tag => '0.1.2'
-  pod 'IMHighlightKit', :git => 'https://github.com/INMO-X/IMHighlightKit.git', :tag => '0.1.2'
+  pod 'IMBaseKit',      :git => 'https://github.com/INMO-X/IMBaseKit.git',      :tag => '0.1.5'
+  pod 'IMHighlightKit', :git => 'https://github.com/INMO-X/IMHighlightKit.git', :tag => '0.1.5'
 end
 ```
 

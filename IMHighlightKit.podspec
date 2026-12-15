@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'IMHighlightKit'
-  s.version          = '0.1.2'
+  s.version          = '0.1.5'
   s.summary          = 'INMO X Highlight (comic / collage task) SDK (static XCFramework)'
   s.description      = <<-DESC
   INMO X「精彩时刻」能力 SDK 静态二进制：漫画 / INS 拼接任务的创建上传、列表、详情、轮询、
@@ -30,7 +30,7 @@ Pod::Spec.new do |s|
     'IMHighlightKit' => ['IMHighlightKit/Resources/PrivacyInfo.xcprivacy']
   }
 
-  s.dependency 'IMBaseKit', '0.1.2'
+  s.dependency 'IMBaseKit', '0.1.5'
   s.dependency 'Moya', '15.0.0'
   s.dependency 'ObjectMapper', '4.4.2'
 end

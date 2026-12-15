@@ -20,8 +20,8 @@ platform :ios, '15.0'
 use_frameworks! :linkage => :static
 
 target 'YourApp' do
-  pod 'IMBaseKit',      :git => 'https://github.com/INMO-X/IMBaseKit.git',      :tag => '0.1.2'
-  pod 'IMHighlightKit', :git => 'https://github.com/INMO-X/IMHighlightKit.git', :tag => '0.1.2'
+  pod 'IMBaseKit',      :git => 'https://github.com/INMO-X/IMBaseKit.git',      :tag => '0.1.5'
+  pod 'IMHighlightKit', :git => 'https://github.com/INMO-X/IMHighlightKit.git', :tag => '0.1.5'
 end
 
 post_install do |installer|
@@ -35,7 +35,7 @@ post_install do |installer|
 end
 ```
 
-依赖版本与打这个包时一致：IMBaseKit 0.1.2、Moya 15.0.0、ObjectMapper 4.4.2。
+依赖版本与打这个包时一致：IMBaseKit 0.1.3、Moya 15.0.0、ObjectMapper 4.4.2。
 
 调用前先用 `IMUtils.set(uid:token:)` 写入登录态，再 `IMHighlightKit.shared.configure(userID:)`。
 
@@ -45,7 +45,7 @@ end
 
 ## 示例
 
-[Example/](Example/) 用 tag `0.1.2` 绑定用户、读取本地任务和 INS 拼接开关，并计算轮询间隔。不登录也能运行。
+[Example/](Example/) 用 tag `0.1.5` 绑定用户、读取本地任务和 INS 拼接开关，并计算轮询间隔。不登录也能运行。
 
 ```bash
 cd Example
